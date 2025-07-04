@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  item: one
+  seller: one
+  reserve_price: 9.99
+  winning_bid_amount: 9.99
+  winner: one
+  started_at: 2025-07-04 10:42:48
+
+two:
+  item: two
+  seller: two
+  reserve_price: 9.99
+  winning_bid_amount: 9.99
+  winner: two
+  started_at: 2025-07-04 10:42:48

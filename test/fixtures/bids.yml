@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  auction: one
+  bidder: one
+  amount: 9.99
+  bid_at: 2025-07-04 10:42:55
+  valid: false
+
+two:
+  auction: two
+  bidder: two
+  amount: 9.99
+  bid_at: 2025-07-04 10:42:55
+  valid: false
